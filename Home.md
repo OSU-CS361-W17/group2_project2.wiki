@@ -7,6 +7,8 @@ UI Designs
 
 #Target Platform#
 1. Modern Web Browsers: Chrome, Safari, Firefox, and Internet Explorer
+2. PC or Mac laptop or desktop computer. Target specs: 15.6in monitor
 
 #Target User#
-1. Flash based game player/ browser game player. Users who enjoyed sites like addictinggames.com, newgounds.com, miniclip.com, homestarrunner.com , etc.
+1. Users who enjoy Flash based games/ browser games. Users who enjoyed sites like addictinggames.com, newgounds.com, miniclip.com, homestarrunner.com , etc.
+2. Target user age group is between 
