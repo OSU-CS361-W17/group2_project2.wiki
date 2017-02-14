@@ -1,16 +1,16 @@
 Welcome to the group2_project2 wiki!
 
-UI Designs
+#UI Designs#
 1. Battleship: Mobile Combat targeted to IOS and Android users.  
-*By Joseph Struth
+**By Joseph Struth**
 [Battleship: Mobile Combat UI Design](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-13.pdf)
 
 2. Battleship: Classic targeted to fans of arcade games.  
-*By Joseph Struth  
+**By Joseph Struth** 
 [Battleship:Classic UI Design](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-13%20(1).pdf)
 
 3. Battleship: KIDZ targeted to young children who have access to a web browser.
-* By Joseph Struth  
+**By Joseph Struth**  
  [Battleship: KIDZ UI Design](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-13%20(2).pdf)
 
 
