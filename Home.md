@@ -5,11 +5,13 @@ UI Designs
 * By Joseph Struth
 [Battleship: Mobile Combat UI Design](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-13.pdf)
 
-1. Battleship: Classic targeted to IOS and Androidfans of arcade games.
-* By Joseph Struth
+2. Battleship: Classic targeted to fans of arcade games.  
+*By Joseph Struth  
+[Battleship:Classic UI Design](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-13%20(1).pdf)
 
 3. Battleship: KIDZ targeted to young children who have access to a web browser.
-* By Joseph Struth [Battleship: KIDZ UI Design](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-13%20(2).pdf)
+* By Joseph Struth  
+ [Battleship: KIDZ UI Design](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-13%20(2).pdf)
 
 
 #Target Platform#
