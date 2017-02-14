@@ -5,6 +5,13 @@ UI Designs
 * By Joseph Struth
 [Battleship: Mobile Combat UI Design](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-13.pdf)
 
+1. Battleship: Classic targeted to IOS and Androidfans of arcade games.
+* By Joseph Struth
+
+3. Battleship: KIDZ targeted to young children who have access to a web browser.
+* By Joseph Struth [Battleship: KIDZ UI Design](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-13%20(2).pdf)
+
+
 #Target Platform#
 1. Modern Web Browsers: Chrome, Safari, Firefox, and Internet Explorer
 2. PC or Mac laptop or desktop computer. Target specs: 15.6in monitor
