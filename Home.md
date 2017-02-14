@@ -11,4 +11,6 @@ UI Designs
 
 #Target User#
 1. Users who enjoy Flash based games/ browser games. Users who enjoyed sites like addictinggames.com, newgounds.com, miniclip.com, homestarrunner.com , etc.
-2. Target user age group is between 
+2. Target user age group is between 10 to 14 years of age. Children are the target users of this game.
+3. Target user is Kyle or Katie who have just and are looking to enjoy a quick game of battleship to unwind after school. Crack open a cold Capri-Sun, kick back and challenge their friends or a computer to a challenging take on the classic game of battleship!
+4. Join the fun, and log in today!
