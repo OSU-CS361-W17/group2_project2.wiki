@@ -16,7 +16,8 @@ Welcome to the group2_project2 wiki!
 4. Battleship: Simple layouts and control designs.
 **By Kevin Turkington**
 [Battleship: layouts Mocks 1-3](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/KevinUIDesigns.pdf)
-
+5. https://github.com/OSU-CS361-W17/group2_project2/blob/master/20170216_223216.jpg,
+Meagan Olsen
 
 
 #Target Platform#
