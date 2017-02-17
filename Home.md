@@ -18,6 +18,7 @@ Welcome to the group2_project2 wiki!
 [Battleship: layouts Mocks 1-3](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/KevinUIDesigns.pdf)
 
 
+
 #Target Platform#
 1. Modern Web Browsers: Chrome, Safari, Firefox, and Internet Explorer
 2. PC or Mac laptop or desktop computer. Target specs: 15.6in monitor
@@ -27,3 +28,6 @@ Welcome to the group2_project2 wiki!
 2. Target user age group is between 10 to 14 years of age. Children are the target users of this game.
 3. Target user is Kyle or Katie who have just and are looking to enjoy a quick game of battleship to unwind after school. Crack open a cold Capri-Sun, kick back and challenge their friends or a computer to a challenging take on the classic game of battleship!
 4. Join the fun, and log in today!
+
+#UI Theme#
+* With a target audience of children ages 10 - 14, this battleship game will attempt to have a familiar look and feel to other applications and games children use. Minecraft a hugely popular game is played by children of all ages, and using this as a color palette we will change the board colors to have a familiar look and feel. The pixel art style of Minecraft also evokes a feeling of nostalgia for the classic Hasbro battleship game board.
