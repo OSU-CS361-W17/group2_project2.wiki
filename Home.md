@@ -50,7 +50,7 @@ Meagan Olsen
 * Error Game Board State:
 [Battleship: Error State Paper Prototype](https://github.com/OSU-CS361-W17/group2_project2/blob/master/New%20Doc%202017-02-16%20(1).pdf)
 
-*Blank State Board State:
+* Blank State Board State:
 [Battleship: Blank State Paper Prototype](https://github.com/OSU-CS361-W17/group2_project2/blob/master/New%20Doc%202017-02-16%20(2).pdf)
 
 
