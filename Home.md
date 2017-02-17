@@ -13,6 +13,10 @@ Welcome to the group2_project2 wiki!
 **By Joseph Struth**  
  [Battleship: KIDZ UI Design](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-13%20(2).pdf)
 
+4-6. Battleship: Simple layouts and control designs.
+**By Kevin Turkington**
+[Battleship: layouts Mocks 1-3](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/KevinUIDesigns.pdf)
+
 
 #Target Platform#
 1. Modern Web Browsers: Chrome, Safari, Firefox, and Internet Explorer
