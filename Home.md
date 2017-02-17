@@ -16,9 +16,19 @@ Welcome to the group2_project2 wiki!
 4. Battleship: Simple layouts and control designs.
 **By Kevin Turkington**
 [Battleship: layouts Mocks 1-3](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/KevinUIDesigns.pdf)
-5. https://github.com/OSU-CS361-W17/group2_project2/blob/master/20170216_223216.jpg,https://github.com/OSU-CS361-W17/group2_project2/blob/master/20170216_223224.jpg,
-Meagan Olsen
 
+5. https://github.com/OSU-CS361-W17/group2_project2/blob/master/20170216_223216.jpg,https://github.com/OSU-CS361-W17/group2_project2/blob/master/20170216_223224.jpg,
+Meagan Olsen  
+
+6. Battleship Paper Designs
+**By Mark Bereza**
+[Battleship: UI Rough Drafts](https://github.com/OSU-CS361-W17/group2_project2/New Doc 2017-02-16.pdf)
+
+The first is an asymmetric design that puts focus on the enemy board since that's where most of the action happens and actively keeps track of the coordinate position of the cursor and strategic values like hits, misses, ships sunk (enemy) and ships remaining (enemy). It also includes a hyperlink to a rules page. This view focuses on strategy, rules, and numbers, and appeals to the nerdier folk who enjoy tabletop RPGs and board games.  
+
+The second is a fairly basic implementation with click to fire functionality on the enemy board and a drop and drop functionality for ship placement. Finally, the overall text of the design is humor focused, appealing to younger audiences.  
+
+The final UI is stage focuses, updating the Stage section and the Todo section to reflect the current "phase" of the game. Additionally, the large buttons to confirm fire or place once the user interacts w/ the board puts emphasis on the actions and phases taken throughout a game of Battleship. In this sense, it appeals to users with low attention spans or multitaskers, people that would play the game while doing something else, likely people of college age.
 
 #Target Platform#
 1. Modern Web Browsers: Chrome, Safari, Firefox, and Internet Explorer
