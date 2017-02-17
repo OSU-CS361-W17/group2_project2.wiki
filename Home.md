@@ -28,7 +28,7 @@ Meagan Olsen
 
 * The second is a fairly basic implementation with click to fire functionality on the enemy board and a drop and drop functionality for ship placement. Finally, the overall text of the design is humor focused, appealing to younger audiences.  
 
-* The final UI is stage focuses, updating the Stage section and the Todo section to reflect the current "phase" of the game. Additionally, the large buttons to confirm fire or place once the user interacts w/ the board puts emphasis on the actions and phases taken throughout a game of Battleship. In this sense, it appeals to users with low attention spans or multitaskers, people that would play the game while doing something else, likely people of college age.
+* The final UI is stage focused, updating the Stage section and the Todo section to reflect the current "phase" of the game. Additionally, the large buttons to confirm fire or place once the user interacts w/ the board puts emphasis on the actions and phases taken throughout a game of Battleship. In this sense, it appeals to users with low attention spans or multitaskers, people that would play the game while doing something else, likely people of college age.
 
 #Target Platform#
 1. Modern Web Browsers: Chrome, Safari, Firefox, and Internet Explorer
