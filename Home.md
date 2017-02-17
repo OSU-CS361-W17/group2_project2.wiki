@@ -34,5 +34,5 @@ Welcome to the group2_project2 wiki!
 
 #Paper Prototype#
 * Regular Game Board State:
-[Battleship: layouts Mocks 1-3](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/KevinUIDesigns.pdf)
+[Battleship: Regular State Paper Prototype](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-16.pdf)
 
