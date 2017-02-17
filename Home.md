@@ -31,3 +31,8 @@ Welcome to the group2_project2 wiki!
 
 #UI Theme#
 * With a target audience of children ages 10 - 14, this battleship game will attempt to have a familiar look and feel to other applications and games children use. Minecraft a hugely popular game is played by children of all ages, and using this as a color palette we will change the board colors to have a familiar look and feel. The pixel art style of Minecraft also evokes a feeling of nostalgia for the classic Hasbro battleship game board.
+
+#Paper Prototype#
+* Regular Game Board State:
+[Battleship: layouts Mocks 1-3](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/KevinUIDesigns.pdf)
+
