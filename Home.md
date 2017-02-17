@@ -21,7 +21,7 @@ Welcome to the group2_project2 wiki!
 Meagan Olsen  
 
 6. Battleship Paper Designs
-**By Mark Bereza**
+**By Mark Bereza**  
 [Battleship: UI Rough Drafts](https://github.com/OSU-CS361-W17/group2_project2/New Doc 2017-02-16.pdf)
 
 The first is an asymmetric design that puts focus on the enemy board since that's where most of the action happens and actively keeps track of the coordinate position of the cursor and strategic values like hits, misses, ships sunk (enemy) and ships remaining (enemy). It also includes a hyperlink to a rules page. This view focuses on strategy, rules, and numbers, and appeals to the nerdier folk who enjoy tabletop RPGs and board games.  
