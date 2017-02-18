@@ -17,7 +17,7 @@ Welcome to the group2_project2 wiki!
 **By Kevin Turkington**
 [Battleship: layouts Mocks 1-3](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/KevinUIDesigns.pdf)
 
-5.group2_project2/KIC Document 0001 (6).pdf
+5.
 UI Designs
 -Meagan Olsen  
 
