@@ -54,10 +54,10 @@ Welcome to the group2_project2 wiki!
 [Battleship: Blank State Paper Prototype](https://github.com/OSU-CS361-W17/group2_project2/blob/master/New%20Doc%202017-02-16%20(2).pdf)
 
 #3 Best UI Designs#
-1. [Battleship: layouts Mock 1](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/KevinUIDesigns.pdf) By Kevin Turkington. 
+1. [Battleship: layouts Mock 1](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/KevinUIDesigns.pdf) By Kevin Turkington.  
 UI Design component from Mock 1 adds rows and columns to the game board. Also places game boards side by side to emulate a physical game of battleship.
 
-2. [Battleship:Classic UI Design](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-13%20(1).pdf) By Joseph Struth. 
+2. [Battleship:Classic UI Design](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-13%20(1).pdf) By Joseph Struth.  
 UI Design component from Battleship:Classic adds color and style to the board. Going for an 8 bit or Arcade theme means adding color to the game board to reach out to the target audience of children. 
 
 3. [Battleship Paper Designs #3](https://github.com/OSU-CS361-W17/group2_project2/New Doc 2017-02-16.pdf) By Mark Bereza.  
