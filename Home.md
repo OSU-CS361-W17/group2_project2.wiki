@@ -59,3 +59,6 @@ UI Design component from Mock 1 adds rows and columns to the game board. Also pl
 
 2. [Battleship:Classic UI Design](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-13%20(1).pdf) By Joseph Struth. 
 UI Design component from Battleship:Classic adds color and style to the board. Going for an 8 bit or Arcade theme means adding color to the game board to reach out to the target audience of children. 
+
+3. [Battleship Paper Designs #3](https://github.com/OSU-CS361-W17/group2_project2/New Doc 2017-02-16.pdf) By Mark Bereza.  
+The design is fairly basic, but the simplicity of form and the elements of humor allow this design to mesh well with our aforementioned demographic of adolescents.
