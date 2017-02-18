@@ -51,7 +51,7 @@ Welcome to the group2_project2 wiki!
 [Battleship: Error State Paper Prototype](https://github.com/OSU-CS361-W17/group2_project2/blob/master/New%20Doc%202017-02-16%20(1).pdf)
 
 * Blank State Board State:
-[Battleship: Blank State Paper Prototype](http://github.com/OSU-CS361-W17/group2_project2/blod/ui-designs/New%20Doc%202017-02-17%20(1).pdf)
+[Battleship: Blank State Paper Prototype](http://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-17%20(1).pdf)
 
 #3 Best UI Designs#
 1. [Battleship: layouts Mock 1](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/KevinUIDesigns.pdf) By Kevin Turkington.  
