@@ -53,6 +53,9 @@ Welcome to the group2_project2 wiki!
 * Blank State Board State:
 [Battleship: Blank State Paper Prototype](http://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-17%20(1).pdf)
 
+* Updated Paper Prototype
+[Updated Paper Prototype](http://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/New%20Doc%202017-02-17%20(1).pdf)
+
 #3 Best UI Designs#
 1. [Battleship: layouts Mock 1](https://github.com/OSU-CS361-W17/group2_project2/blob/ui-designs/KevinUIDesigns.pdf) By Kevin Turkington.  
 UI Design component from Mock 1 adds rows and columns to the game board. Also places game boards side by side to emulate a physical game of battleship.
